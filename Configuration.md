@@ -1,0 +1,22 @@
+This documentation page is WIP.
+
+# Configuration files (including templates)
+
+* `/opt/.selfomat.type`: has `<box_type>` as its contents (is read during run-time)
+* `./settings/`: holds multiple JSON files
+  * `<box_type>.json`:
+    * setup-specific settings are stored in this JSON file; at startup the code tries to open the JSON file with where `box_type` is initialized to a hard-coded default value during compile-time but can be replaced by the contents of `/opt/.selfomat.type` (see above)
+    * settings inside the file are: `camera_type`, `has_flash`, `has_button`, `disable_watchdog`, `debug`, `button_port_name`, `image_dir` , `show_led_setup`, `force_image_dir_mountpoint`, `fullscreen`.
+      * You need to give a valid `image_dir` and specify whether it needs to be a mount point or not via `force_image_dir_mountpoint` (`<HOME>/<USERNAME>/Pictures` is a possibility).
+* inside `<HOME>/`
+  * ` .selfomat_settings.json`: 
+    * settings: `trigger_counter`, `storage_enabled`, `printer_enabled`, `template_enabled`, `flash_enabled`, `show_agreement`, `filter_choice`, `filter_gain`, `debug_log_enabled`, `autofocus_before_trigger`, `frontend_language_choice`)
+    * acessed by `BoothLogic::readSettings()` and `BoothLogic::readSettings()`
+    * `BoothLogic::readSettings()` tries to read settings from this file and otherwise (if the file does not exist) uses hard-coded default values
+    * `BoothLogic::readSettings()` tries to write this file
+  * `/.template.png`: ? accessed by `ImageProcessor::loadTemplateImage()`
+  * `/.template_props.json`: ? accessed by `ImageProcessor::loadTemplateImage()` and `ImageProcessor::updateTemplate()`
+  * `/.template_screen.png`: ? accessed by `ImageProcessor::updateTemplate()` and `BoothGui::reloadTemplate()`
+  * `/.template_screen_props.json`: ? acessed by `ImageProcessor::updateTemplate()` and `BoothGui::reloadTemplate()`
+
+* `CAMLIBS` environment variable? (the script `./start.sh` sets it to `./libs` but that folder does not exist after cloning and building; not sure if this is really required); accessed by `GphotoCamera::start()`
