@@ -2,6 +2,12 @@ This documentation page is WIP.
 
 # Configuration files (including templates)
 
+## Environment variables
+
+* `CAMLIBS` environment variable related to libgphoto2 and/or gphoto2 (the script `./start.sh` sets it to `./libs` but that folder does not exist after cloning and building; not sure if this is really required); accessed by `GphotoCamera::start()`
+
+## Settings
+
 * `/opt/.selfomat.type`: has `<box_type>` as its contents (is read during run-time)
 * `./settings/`: holds multiple JSON files
   * `<box_type>.json`:
@@ -14,9 +20,10 @@ This documentation page is WIP.
     * acessed by `BoothLogic::readSettings()` and `BoothLogic::readSettings()`
     * `BoothLogic::readSettings()` tries to read settings from this file and otherwise (if the file does not exist) uses hard-coded default values
     * `BoothLogic::readSettings()` tries to write this file
-  * `/.template.png`: ? accessed by `ImageProcessor::loadTemplateImage()`
-  * `/.template_props.json`: ? accessed by `ImageProcessor::loadTemplateImage()` and `ImageProcessor::updateTemplate()`
-  * `/.template_screen.png`: ? accessed by `ImageProcessor::updateTemplate()` and `BoothGui::reloadTemplate()`
-  * `/.template_screen_props.json`: ? acessed by `ImageProcessor::updateTemplate()` and `BoothGui::reloadTemplate()`
 
-* `CAMLIBS` environment variable? (the script `./start.sh` sets it to `./libs` but that folder does not exist after cloning and building; not sure if this is really required); accessed by `GphotoCamera::start()`
+## Templates
+
+* `/.template.png`: ? accessed by `ImageProcessor::loadTemplateImage()`
+* `/.template_props.json`: ? accessed by `ImageProcessor::loadTemplateImage()` and `ImageProcessor::updateTemplate()`
+* `/.template_screen.png`: ? accessed by `ImageProcessor::updateTemplate()` and `BoothGui::reloadTemplate()`
+* `/.template_screen_props.json`: ? acessed by `ImageProcessor::updateTemplate()` and `BoothGui::reloadTemplate()`
