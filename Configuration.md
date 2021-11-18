@@ -1,6 +1,6 @@
 This documentation page is WIP.
 
-# Configuration files (including templates)
+# Configuration files
 
 ## Environment variables
 
@@ -27,3 +27,9 @@ This documentation page is WIP.
 * `/.template_props.json`: ? accessed by `ImageProcessor::loadTemplateImage()` and `ImageProcessor::updateTemplate()`
 * `/.template_screen.png`: ? accessed by `ImageProcessor::updateTemplate()` and `BoothGui::reloadTemplate()`
 * `/.template_screen_props.json`: ? acessed by `ImageProcessor::updateTemplate()` and `BoothGui::reloadTemplate()`
+
+
+# Web app
+
+Software provides a website via web server.
+tbc
