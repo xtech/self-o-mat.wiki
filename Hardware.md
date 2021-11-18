@@ -2,22 +2,23 @@
 
 ## Computers
 
-* The self-o-mat software typically runs on Raspberry Pi 3 B+ and on Raspberry Pi 4 single board computers
+* The self-o-mat software typically runs on Raspberry Pi 3 B+ and on Raspberry Pi 4 single board computers; the operating system and software applications are stored on an SD card
   * The [self-o-mat kits provided by x-tech UG](https://shop.self-o-mat.de/18-fotobox-bausatz) are based on them. SD card images for the base installation are provided under https://help.self-o-mat.de/books/downloads-anleitungen-fotobox-software/page/fotobox-software.
 
 
 ## Screens
 
-tbc
+* [self-o-mat kits provided by x-tech UG](https://shop.self-o-mat.de/18-fotobox-bausatz) use an 10.1" IPS Panel with a resolution of 1280 x 800 pixels
 
 
 ## Optional accessories
 
 * Arcade button (trigger)
 * On/off switch
-* LED ring
+* LED ring (to show countdown)
 * Power supplies
 * [self-o-mat kits provided by x-tech UG](https://shop.self-o-mat.de/18-fotobox-bausatz): Controller-Board
+* Cables
 
 
 # Cameras
