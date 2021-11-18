@@ -13,10 +13,11 @@ tbc
 
 ## Optional accessories
 
-* Button
+* Arcade button (trigger)
 * On/off switch
 * LED ring
 * Power supplies
+* [self-o-mat kits provided by x-tech UG](https://shop.self-o-mat.de/18-fotobox-bausatz): Controller-Board
 
 
 # Cameras
