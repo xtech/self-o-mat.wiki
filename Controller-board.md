@@ -20,6 +20,10 @@ Here it the pinout used by the firmware:
 | 3   | `PIN_SWITCH` | ON/OFF Switch     | Input  | Connect ON/OFF switch with a pull-up resistor. If not needed, pull to 5V     |
 | 8   | `PIN_ON`     | POWER             | Output | Can be used to control PC/screen power. Connect PC/screen via relay or leave open if unused |
 
+The pin definitions can be found in [*globals.h*](https://github.com/xtech/self-o-mat/blob/master/Arduino/SelfomatController/globals.h).
+
+**Please take care when changing these as there may be dependencies on PCBs/hard-wiring!**
+
 Wiring TBC
 
 # Firmware
