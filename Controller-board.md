@@ -23,3 +23,40 @@ Here it the pinout used by the firmware:
 # Firmware
 
 The firmware is located in [./Arduino](https://github.com/xtech/self-o-mat/tree/master/Arduino).
+
+In order to build the Arduino sketch, an installation of the Arduino IDE is required.
+
+## Known issues
+
+Building the Arduino sketch yields the following error message:
+
+```
+globals.h:4:10: fatal error: Adafruit_NeoPixel.h: No such file or directory
+ #include <Adafruit_NeoPixel.h>
+          ^~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+exit status 1
+
+Adafruit_NeoPixel.h: No such file or directory
+```
+
+You forgot to add the Adafruit NeoPixel library. Select *Tools > Manage Libraries...* from the menu. Search for "Adafruit NeoPixel", select the correct library and click the *Install* button.
+
+<img src="https://user-images.githubusercontent.com/6305922/142622409-9dab67cb-6173-448d-a609-1b4ad0ffc31d.png" width="600px">
+
+
+Building the Arduino sketch yields the following error message:
+
+```
+BusyState.cpp:4:10: fatal error: PinChangeInterrupt.h: No such file or directory
+ #include "PinChangeInterrupt.h"
+          ^~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+exit status 1
+PinChangeInterrupt.h: No such file or directory
+```
+
+You forgot to add the PinChangeInterrupt library by NicoHood. Select *Tools > Manage Libraries...* from the menu. Search for "PinChangeInterrupt", select the correct library and click the *Install* button.
+
+<a href="https://user-images.githubusercontent.com/6305922/142622969-5f1d2ddc-01fa-4bed-91ba-2305b275ebd3.png" width="600px">
+
