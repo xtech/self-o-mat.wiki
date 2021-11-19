@@ -17,7 +17,7 @@ Here it the pinout used by the firmware:
 |-----|--------------|-------------------|--------|------------------------------------------------------------------------------|
 | 4   | `PIN_LED`    | NeoPixel data pin | Output | To NeoPixel data input                                                       |
 | 2   | `PIN_BUTTON` | Trigger Button    | Input  | Connect trigger button with a pull-up resistor                               |
-| 3   | `PIN_SWITCH` | ON/OFF Switch     | Input  | Connect ON/OFF switch with a pull-up resistor. If not needed, pull to 5V     |
+| 3   | `PIN_SWITCH` | ON/OFF Switch     | Input  | Connect ON/OFF switch with a pull-up resistor. If not needed, connect to GND for always enabled.     |
 | 8   | `PIN_ON`     | POWER             | Output | Can be used to control PC/screen power. Connect PC/screen via relay or leave open if unused |
 
 The pin definitions can be found in [*globals.h*](https://github.com/xtech/self-o-mat/blob/master/Arduino/SelfomatController/globals.h).
