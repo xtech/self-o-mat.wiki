@@ -10,15 +10,15 @@ The Arduino-based board
 The original board is based on an Arduino Nano.
 
 # Wiring
-
+PIN_ON
 Here it the pinout used by the firmware:
 
-| Pin | Function          | Connection                                                                                  |
-|-----|-------------------|---------------------------------------------------------------------------------------------|
-| 4   | NeoPixel data pin | To NeoPixel data input                                                                      |
-| 2   | Trigger Button    | Connect trigger button with a pull-up resistor                                              |
-| 3   | ON/OFF Switch     | Connect ON/OFF switch with a pull-up resistor. If not needed, pull to 5V                    |
-| 8   | POWER             | Can be used to control PC/screen power. Connect PC/screen via relay or leave open if unused |
+| Pin | Alias        | Function          | Input/Output | Connection                                                             |
+|-----|--------------|-------------------|--------|------------------------------------------------------------------------------|
+| 4   | `PIN_LED`    | NeoPixel data pin | Output | To NeoPixel data input                                                       |
+| 2   | `PIN_BUTTON` | Trigger Button    | Input  | Connect trigger button with a pull-up resistor                               |
+| 3   | `PIN_SWITCH` | ON/OFF Switch     | Input  | Connect ON/OFF switch with a pull-up resistor. If not needed, pull to 5V     |
+| 8   | `PIN_ON`     | POWER             | Output | Can be used to control PC/screen power. Connect PC/screen via relay or leave open if unused |
 
 # Firmware
 
