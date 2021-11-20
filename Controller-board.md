@@ -38,7 +38,9 @@ The firmware basically implements a finite state machine. It reacts on different
 
 <a href="https://user-images.githubusercontent.com/6305922/142733340-9b46c9a4-0e6c-4ec0-b98c-6f3d92d67f7c.png" width="600px">
 
+
 *(Note: The state diagram is WIP; it is documented as PlantUML diagram and will be part of the repository.)*
+
 
 ## Building the firmware
 
