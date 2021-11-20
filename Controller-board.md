@@ -4,6 +4,8 @@ The Arduino-based board
 * connects the arcade button and the LED ring to a Raspberry Pi and
 * powers the screen and the Raspberry Pi and connects the on/off switch.
 
+The communication interface betwenn the Arduino and the Raspberry Pi is a serial interface.
+
 
 # Hardware
 
@@ -26,7 +28,25 @@ The pin definitions can be found in [*globals.h*](https://github.com/xtech/self-
 
 **Please take care when changing these as there may be dependencies on PCBs/hard-wiring!**
 
-Wiring TBC
+*Wiring TBC*
+
+
+# Serial commands
+
+* identification: send "\2i ", expect 'b' as response
+* heartbeat: send '.'
+* signal picture taken: send 'k'
+* trigger flash: '#'
+* signal update mode: 'f'
+* signal print in progress: 'p'
+* signal agreement is shown: 'a'
+* enable/disable stress test: send 'S'/'s' (not supported by firmware, is it?)
+* signal remote trigger: 't'
+* query settings from board: send '?', expect settings as response
+* move LED ring light offset to the right: send '>'
+* move LED ring light offset to the left: send '<'
+
+
 
 # Firmware
 
