@@ -32,9 +32,19 @@ Wiring TBC
 
 The firmware is located in [./Arduino](https://github.com/xtech/self-o-mat/tree/master/Arduino).
 
+The firmware basically implements a finite state machine. It reacts on different inputs (button press, ON/OFF switch level, the camera's flash trigger, inputs via the serial interface) and controls different outputs (mainly the LED ring light, an optional PCB flash, replies via the serial interface).
+
+## State machine
+
+<a href="https://user-images.githubusercontent.com/6305922/142733340-9b46c9a4-0e6c-4ec0-b98c-6f3d92d67f7c.png" width="600px">
+
+*(Note: The state diagram is WIP; it is documented as PlantUML diagram and will be part of the repository.)*
+
+## Building the firmware
+
 In order to build the Arduino sketch, an installation of the Arduino IDE is required.
 
-## Known issues
+### Known issues
 
 Building the Arduino sketch yields the following error message:
 
