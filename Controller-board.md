@@ -49,15 +49,16 @@ List of commands, command arguments and expected responses:
 
 * identification: send 'i' (encodes as "\2i "), expect 'b' as response
 * heartbeat: send '.'
+* enable/disable watchdog: send '!' and one argument byte (enable/disable)
 * signal picture taken: send 'k'
 * trigger flash: '#'
-* signal update mode: 'f'
+* signal update mode: 'f', expect 'F' as immediate response and finally 'a'
 * signal print in progress: 'p'
-* signal agreement is shown: 'a' (no command arguments)
+* signal agreement is shown: 'a' (no command arguments), expect 'A' as immediate response and finally 'a'
 * enable/disable stress test: send 'S'/'s' (not supported by firmware, is it?)
 * signal remote trigger: 't'
-* query settings from board: send '?', expect settings as response
-* write settings to board: send '$' followed by settings sequence
+* query settings from board: send '?', expect settings as response (prefixed with '$') or "E1"/"E2"/"E3" on error
+* write settings to board: send '$' followed by settings sequence, expect 'k' as response
 * move LED ring light offset to the right: send '>'
 * move LED ring light offset to the left: send '<'
 
