@@ -53,14 +53,14 @@ List of commands, command arguments and expected responses:
 * signal picture taken: send 'k'
 * trigger flash: '#'
 * signal update mode: 'f', expect 'F' as immediate response and finally 'a'
-* signal print in progress: 'p'
+* signal print in progress: 'p'; may receive 'c' when button has been pressed to cancel print
 * signal agreement is shown: 'a' (no command arguments), expect 'A' as immediate response and finally 'a'
 * enable/disable stress test: send 'S'/'s' (not supported by firmware, is it?)
-* signal remote trigger: 't'
+* signal remote trigger: 't', do not expect any response
 * query settings from board: send '?', expect settings as response (prefixed with '$') or "E1"/"E2"/"E3" on error
 * write settings to board: send '$' followed by settings sequence, expect 'k' as response
-* move LED ring light offset to the right: send '>'
-* move LED ring light offset to the left: send '<'
+* move LED ring light offset to the right: send '>', expect current settings as response (prefixed with '$')
+* move LED ring light offset to the left: send '<', expect current settings as response (prefixed with '$')
 
 ### Settings structure
 
