@@ -45,8 +45,6 @@ Basically each sent packet starts with a command byte (see the list below) and o
 
 For example the "accept agreement" command simply consists of the command 'a' followed by a space character ' '.
 
-The "write settings" command consists of a '$' byte and is followed by `sizeof(settings)` bytes of data. The settings data type is a struct which holds all settings of the self-o-mat controller board. The last two bytes of the struct are used as CRC checksum. Finally a space character ' ' needs to be sent in order to finalize the packet.
-
 List of commands, command arguments and expected responses:
 
 * identification: send 'i' (encodes as "\2i "), expect 'b' as response
@@ -63,6 +61,24 @@ List of commands, command arguments and expected responses:
 * move LED ring light offset to the right: send '>'
 * move LED ring light offset to the left: send '<'
 
+### Settings structure
+
+The "write settings" command consists of a '$' byte and is followed by `sizeof(settings)` bytes of data. The settings data type is a struct which holds all settings of the self-o-mat controller board. The last two bytes of the struct are used as CRC checksum. Finally a space character ' ' needs to be sent in order to finalize the packet.
+
+```
+#pragma pack(push, 1)
+            struct settings {
+                uint8_t ledTypeIndex;
+                uint8_t ledCount;
+                uint8_t ledOffset;
+                uint16_t countDownMillis;
+                uint32_t flashDurationMicros;
+                uint8_t flashMode;
+                uint8_t maxLedBrightness;
+                uint16_t crcChecksum;
+            } __attribute__((packed)) settings;
+#pragma pack(pop)
+```
 
 
 # Firmware
