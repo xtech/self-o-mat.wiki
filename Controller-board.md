@@ -49,7 +49,7 @@ The "write settings" command consists of a '$' byte and is followed by `sizeof(s
 
 List of commands, command arguments and expected responses:
 
-* identification: send "\2i ", expect 'b' as response
+* identification: send 'i' (encodes as "\2i "), expect 'b' as response
 * heartbeat: send '.'
 * signal picture taken: send 'k'
 * trigger flash: '#'
