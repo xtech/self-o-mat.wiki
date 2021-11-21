@@ -71,7 +71,7 @@ The firmware basically implements a finite state machine. It reacts on different
 
 ## State machine
 
-<img src="https://user-images.githubusercontent.com/6305922/142733340-9b46c9a4-0e6c-4ec0-b98c-6f3d92d67f7c.png" width="600px">
+<img src="https://user-images.githubusercontent.com/6305922/142767812-04defc69-a4bc-4495-b5b6-5bf37319d968.png" width="600px">
 
 *(Note: The state diagram is WIP; it is documented as PlantUML diagram and will be part of the repository.)*
 
