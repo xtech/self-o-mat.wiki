@@ -33,6 +33,8 @@ The pin definitions can be found in [*globals.h*](https://github.com/xtech/self-
 
 # Serial interface
 
+The serial interface uses a baudrate of 38400.
+
 ## Serial protocol
 
 The communication between the Arduino and the Raspberry Pi is encoded with [Consistent Overhead Byte Stuffing (COBS)](https://en.wikipedia.org/wiki/Consistent_Overhead_Byte_Stuffing). The null/zero byte (`0x00`) cannot be used as delimiter because of issues with the boot loader. This is why the space character (`0x20`) has been chosen. For packet decoding and encoding the [PacketSerial Arduino library](https://www.arduino.cc/reference/en/libraries/packetserial/) is used.
