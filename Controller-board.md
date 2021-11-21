@@ -39,16 +39,25 @@ The communication between the Arduino and the Raspberry Pi is encoded with [Cons
 
 ## Serial commands
 
+Basically each sent packet starts with a command byte (see the list below) and optionally some data bytes. The receiver reads the first byte and then decides how many data bytes are needed as an argument (for many commands no data is needed). Then it checks if enough data is present and reads the data.
+
+For example the "accept agreement" command simply consists of the command 'a' followed by a space character ' '.
+
+The "write settings" command consists of a '$' byte and is followed by `sizeof(settings)` bytes of data. The settings data type is a struct which holds all settings of the self-o-mat controller board. The last two bytes of the struct are used as CRC checksum. Finally a space character ' ' needs to be sent in order to finalize the packet.
+
+List of commands, command arguments and expected responses:
+
 * identification: send "\2i ", expect 'b' as response
 * heartbeat: send '.'
 * signal picture taken: send 'k'
 * trigger flash: '#'
 * signal update mode: 'f'
 * signal print in progress: 'p'
-* signal agreement is shown: 'a'
+* signal agreement is shown: 'a' (no command arguments)
 * enable/disable stress test: send 'S'/'s' (not supported by firmware, is it?)
 * signal remote trigger: 't'
 * query settings from board: send '?', expect settings as response
+* write settings to board: send '$' followed by settings sequence
 * move LED ring light offset to the right: send '>'
 * move LED ring light offset to the left: send '<'
 
