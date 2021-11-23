@@ -1,7 +1,7 @@
 The [self-o-mat kits provided by x-tech UG](https://shop.self-o-mat.de/18-fotobox-bausatz) include a controller board.
 
 The Arduino-based board 
-* connects the arcade button and the LED ring to a Raspberry Pi and
+* connects the arcade button and the LED ring (with 16 LEDs as default) to a Raspberry Pi single board computer and
 * powers the screen and the Raspberry Pi and connects the on/off switch.
 
 The communication interface betwenn the Arduino and the Raspberry Pi is a serial interface.
@@ -90,7 +90,7 @@ The firmware basically implements a finite state machine. It reacts on different
 
 ## State machine
 
-<img src="https://user-images.githubusercontent.com/6305922/142767812-04defc69-a4bc-4495-b5b6-5bf37319d968.png" width="600px">
+<img src="https://user-images.githubusercontent.com/6305922/143131379-6f13f25f-5e4f-4a68-8401-556b4b6f1b46.png" width="600px">
 
 *(Note: The state diagram is WIP; it is documented as PlantUML diagram and will be part of the repository.)*
 
