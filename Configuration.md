@@ -31,5 +31,6 @@ This documentation page is WIP.
 
 # Web app
 
-Software provides a website via web server.
-tbc
+The self-o-mat software provides a configuration website via built-in web server. The web server uses port 9080, i.e. it can be accessed using the URL `http://<IP>:9080`.
+
+The interface between the web server and the standalone photo booth application is [Protocol Buffers (Protobuf)](https://en.wikipedia.org/wiki/Protocol_Buffers) - a free and open-source cross-platform data format used to serialize structured data.
