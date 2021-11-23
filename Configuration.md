@@ -23,10 +23,16 @@ This documentation page is WIP.
 
 ## Templates
 
-* `/.template.png`: ? accessed by `ImageProcessor::loadTemplateImage()`
-* `/.template_props.json`: ? accessed by `ImageProcessor::loadTemplateImage()` and `ImageProcessor::updateTemplate()`
-* `/.template_screen.png`: ? accessed by `ImageProcessor::updateTemplate()` and `BoothGui::reloadTemplate()`
-* `/.template_screen_props.json`: ? acessed by `ImageProcessor::updateTemplate()` and `BoothGui::reloadTemplate()`
+There are currently four template files:
+
+* `/.template.png` (accessed by `ImageProcessor::loadTemplateImage()`)
+* `/.template_screen.png` (accessed by `ImageProcessor::updateTemplate()` and `BoothGui::reloadTemplate()`)
+* `/.template_props.json` (accessed by `ImageProcessor::loadTemplateImage()` and `ImageProcessor::updateTemplate()`)
+* `/.template_screen_props.json` (accessed by `ImageProcessor::updateTemplate()` and `BoothGui::reloadTemplate()`)
+
+All 4 files will be created by the software as soon as a template is uploaded using the website.
+The two `.png` files are the images: `/.template.png` is the full resolution template, the `template_screen.png` is the template scaled down for the user interface. This allows faster rendering since we don't need to scale it later. 
+The two `_prop.json` files contain the rectangle where the image needs to be inserted in pixel coordinates. Again there is a file for the final print file as well as for the low resolution screen preview.
 
 
 # Web app
