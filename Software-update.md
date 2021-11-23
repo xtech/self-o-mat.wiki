@@ -1,1 +1,1 @@
-tbc
+`build_app.sh` is used to create `selfomat.update` files. These files contain all self-o-mat binaries and dependencies and are signed for use with the updater running on official self-o-mat boxes. You typically don't need neither the script nor the update file.
