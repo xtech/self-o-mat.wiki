@@ -6,6 +6,7 @@ This documentation page is WIP.
 
 * `CAMLIBS` environment variable related to libgphoto2 and/or gphoto2 (the script `./start.sh` sets it to `./libs` but that folder does not exist after cloning and building; not sure if this is really required); accessed by `GphotoCamera::start()`
 
+
 ## Settings
 
 * `/opt/.selfomat.type`: has `<box_type>` as its contents (is read during run-time)
@@ -15,11 +16,16 @@ This documentation page is WIP.
     * settings inside the file are: `camera_type`, `has_flash`, `has_button`, `disable_watchdog`, `debug`, `button_port_name`, `image_dir` , `show_led_setup`, `force_image_dir_mountpoint`, `fullscreen`.
       * You need to give a valid `image_dir` and specify whether it needs to be a mount point or not via `force_image_dir_mountpoint` (`<HOME>/<USERNAME>/Pictures` is a possibility).
 * inside `<HOME>/`
-  * ` .selfomat_settings.json`: 
+  * `.selfomat_settings.json`: 
     * settings: `trigger_counter`, `storage_enabled`, `printer_enabled`, `template_enabled`, `flash_enabled`, `show_agreement`, `filter_choice`, `filter_gain`, `debug_log_enabled`, `autofocus_before_trigger`, `frontend_language_choice`)
     * acessed by `BoothLogic::readSettings()` and `BoothLogic::readSettings()`
     * `BoothLogic::readSettings()` tries to read settings from this file and otherwise (if the file does not exist) uses hard-coded default values
     * `BoothLogic::readSettings()` tries to write this file
+* internationalization ("i18n") is controlled by the files in `./i18n`
+  * related: `frontend_language_choice` as set in `.selfomat_settings.json` (see above) set the frontend language
+  * `[de|en|fr]_frontend.json`: language definition files (German/English/French) for the photo booth's screen UI
+  * `[de|en.json]`: language definition files (German/English) for the browser accessible settings app
+
 
 ## Templates
 
