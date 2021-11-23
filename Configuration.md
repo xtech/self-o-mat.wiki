@@ -23,6 +23,19 @@ This documentation page is WIP.
 
 ## Templates
 
+Templates basically provide an overlay over the photo printouts.
+The idea is that you can frame the picture or overlay the final picture with a company logo.
+In order to create a template, you simply need to create a PNG frame with a transparent region.
+The photo booth software will detect the transparent region and insert the image there.
+ Note that the image will be scaled in such a way that it's not stretched but covers the whole area.
+
+Example:
+
+<img src="https://camo.githubusercontent.com/b0fcd3334db27e193bcd7e8729d8db19a2b2118166b173b0cf65abadec94162f/68747470733a2f2f68656c702e73656c662d6f2d6d61742e64652f75706c6f6164732f696d616765732f67616c6c6572792f323032302d30332f44796b326f63374577705957434872372d74656d706c6174652e706e67">
+
+An empty template image can be found [here](https://user-images.githubusercontent.com/6305922/143136175-b8ac1162-d455-4087-bf12-62776510a863.png) (1864 x 1228 pixels).
+
+
 There are currently four template files:
 
 * `/.template.png` (accessed by `ImageProcessor::loadTemplateImage()`)
