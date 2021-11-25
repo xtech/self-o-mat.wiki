@@ -28,7 +28,7 @@ The pin definitions can be found in [*globals.h*](https://github.com/xtech/self-
 
 **Please take care when changing these as there may be dependencies on PCBs/hard-wiring!**
 
-*Wiring TBC*
+<img src="https://user-images.githubusercontent.com/6305922/143501991-67d1c25f-5e71-483b-a2b2-edf51be95648.png" width="600px">
 
 
 # Serial interface
