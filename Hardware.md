@@ -17,7 +17,7 @@
 * On/off switch
 * LED ring (to show countdown)
 * Power supplies
-* [self-o-mat kits provided by x-tech UG](https://shop.self-o-mat.de/18-fotobox-bausatz): Controller-Board
+* [self-o-mat kits provided by x-tech UG](https://shop.self-o-mat.de/18-fotobox-bausatz): Controller-Board -> has its own wiki page: [Controller board](https://github.com/xtech/self-o-mat/wiki/Controller-board)
   * Connects the arcade button and the LED ring to a Raspberry Pi
   * Powers the screen and the Raspberry Pi and connects the on/off switch
 * Cables
