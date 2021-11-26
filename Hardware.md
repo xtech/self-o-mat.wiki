@@ -30,5 +30,6 @@ tbc
 
 # Printers
 
-tbc
+## Canon SELPHY CP-1200
 
+Make sure to select the correct media size and landscape orientation: `Hagaki (100x148mm / 3.94"x5.83")` (from Japanese for 'postcard') is typically the size of the photo paper; otherwise scaling effects may take place. Printing might otherwise take longer and yield unexpected results!
