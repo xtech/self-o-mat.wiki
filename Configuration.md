@@ -55,7 +55,7 @@ The two `_prop.json` files contain the rectangle where the image needs to be ins
 
 ### Template properties JSON files
 
-Covers both `/.template_props.json` and ``/.template_screen_props.json`.
+Covers both `/.template_props.json` and `/.template_screen_props.json`.
 
 Expected properties: `offset_x`, `offset_y`, `offset_w`, `offset_h`
 
