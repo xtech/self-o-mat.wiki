@@ -53,6 +53,10 @@ All 4 files will be created by the software as soon as a template is uploaded us
 The two `.png` files are the images: `/.template.png` is the full resolution template, the `template_screen.png` is the template scaled down for the user interface. This allows faster rendering since we don't need to scale it later. 
 The two `_prop.json` files contain the rectangle where the image needs to be inserted in pixel coordinates. Again there is a file for the final print file as well as for the low resolution screen preview.
 
+### .template_props.json
+
+Expected properties: `offset_x`, `offset_y`, `offset_w`, `offset_h`
+
 
 # Web app
 
