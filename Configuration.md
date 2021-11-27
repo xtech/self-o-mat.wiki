@@ -1,4 +1,22 @@
-This documentation page is WIP.
+# Operating system
+
+There are at least three ways:
+
+* Using a Raspberry Pi single board computer
+  * Use the [self-o-mat Base System](https://help.self-o-mat.de/books/english-manuals/page/downloads)
+  * Start with a fresh Raspberry Pi OS installation
+* Using your Linux machine (laptop, desktop, etc.)
+
+Cross reference: [Hardware#computers](https://github.com/xtech/self-o-mat/wiki/Hardware#computers).
+
+
+## Fresh Raspberry Pi OS installation
+
+* Load the image on an SD card and put it back into the Raspberry Pi
+* Boot the Raspberry Pi and follow the configuration guide (localization, password, WiFi, etc.)
+* Install software updates
+* tbc
+
 
 # Configuration files
 
