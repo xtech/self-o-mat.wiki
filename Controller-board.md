@@ -28,6 +28,8 @@ The pin definitions can be found in [*globals.h*](https://github.com/xtech/self-
 
 **Please take care when changing these as there may be dependencies on PCBs/hard-wiring!**
 
+**Please also note that the Fritzing schematic shows resistors with a value of 220 Ohms (red-red-brown color coding). Please choose a higher value for those pull-up/down resistors (around 10kOhms should be ok).**
+
 <img src="https://user-images.githubusercontent.com/6305922/143502205-e5549660-5638-40a4-9489-a117230c53f7.png" width="600px">
 
 
