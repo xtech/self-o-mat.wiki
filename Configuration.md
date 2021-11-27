@@ -16,7 +16,8 @@ Cross reference: [Hardware#computers](https://github.com/xtech/self-o-mat/wiki/H
 * Boot the Raspberry Pi and follow the configuration guide (localization, password, WiFi, etc.)
 * Install software updates
 * Optionally run `raspi-config` to adjust the configuration (e.g. change the hostname, enable SSH for remote access, etc.), reboot
-* You can use `rsync` to copy the repository's contents to the Raspberry Pi:
+* You can clone the repository directly to the Raspberry Pi as described in [README.md](https://github.com/xtech/self-o-mat/blob/master/README.md#clone)
+* Alternatively you can clone it to another machine first and use `rsync` to copy the repository's contents to the Raspberry Pi:
 
   `rsync -a --info=progress2 -e ssh --exclude .git --exclude build/ . pi@192.168.0.188:/home/pi/self-o-mat`
   
