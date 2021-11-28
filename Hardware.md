@@ -9,6 +9,7 @@
 ## Screens
 
 * [self-o-mat kits provided by x-tech UG](https://shop.self-o-mat.de/18-fotobox-bausatz) use an 10.1" IPS Panel with a resolution of 1280 x 800 pixels
+* @maehw also uses an 10.1" screen with a resolution of 1280 × 800 (by Waveshare); it connects via HDMI and also provides capacitive touch; the touch screen functionality is provided as USB HMI device but should be deactivated (for now)
 
 
 ## Optional accessories
