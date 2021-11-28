@@ -12,7 +12,7 @@ Cross reference: [Hardware#computers](https://github.com/xtech/self-o-mat/wiki/H
 
 ## Fresh Raspberry Pi OS installation
 
-* Load the image on an SD card and put it back into the Raspberry Pi
+* Flash the OS image on an SD card and put it back into the Raspberry Pi (flashing can be done by using `dd` or another tool)
 * Boot the Raspberry Pi and follow the configuration guide (localization, password, WiFi, etc.)
 * Install software updates
 * Optionally run `raspi-config` to adjust the configuration (e.g. change the hostname, enable SSH for remote access, etc.), reboot
