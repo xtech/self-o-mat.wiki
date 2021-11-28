@@ -22,10 +22,6 @@ Cross reference: [Hardware#computers](https://github.com/xtech/self-o-mat/wiki/H
 
 # Configuration files
 
-## Environment variables
-
-* `CAMLIBS` environment variable related to libgphoto2 and/or gphoto2 (the script `./start.sh` sets it to `./libs` but that folder does not exist after cloning and building; not sure if this is really required); accessed by `GphotoCamera::start()`
-
 
 ## Settings
 
