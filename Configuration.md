@@ -31,6 +31,7 @@ Cross reference: [Hardware#computers](https://github.com/xtech/self-o-mat/wiki/H
     * setup-specific settings are stored in this JSON file; at startup the code tries to open the JSON file with where `box_type` is initialized to a hard-coded default value during compile-time but can be replaced by the contents of `/opt/.selfomat.type` (see above)
     * settings inside the file are: `camera_type`, `has_flash`, `has_button`, `disable_watchdog`, `debug`, `button_port_name`, `image_dir` , `show_led_setup`, `force_image_dir_mountpoint`, `fullscreen`.
       * You need to give a valid `image_dir` and specify whether it needs to be a mount point or not via `force_image_dir_mountpoint` (`<HOME>/<USERNAME>/Pictures` is a possibility).
+  * **please note** that the `./settings` files are copied to `./build/settings` at build time and changes after a build/ before a new build **do not apply inside of `./settings`**
 * inside `<HOME>/`
   * `.selfomat_settings.json`: 
     * settings: `trigger_counter`, `storage_enabled`, `printer_enabled`, `template_enabled`, `flash_enabled`, `show_agreement`, `filter_choice`, `filter_gain`, `debug_log_enabled`, `autofocus_before_trigger`, `frontend_language_choice`)
