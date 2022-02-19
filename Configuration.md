@@ -91,10 +91,14 @@ CUPS (formerly an acronym for Common UNIX Printing System) is a modular printing
 
 # Tips and tricks, Q&A
 
-- I am running my own setup. Is there a way to automatically unmount the DSLR's SD card? _(see also discussion [#25](https://github.com/xtech/self-o-mat/discussions/25))_
+- **I am running my own setup. Is there a way to automatically unmount the DSLR's SD card?** _(see also discussion [#25](https://github.com/xtech/self-o-mat/discussions/25))_
 
   Typically there is no need to have an SD card inserted into your DSLR. However, using the command `gio mount -s gphoto2` should do the trick.
 
-- Are the photos also stored on the self-o-mat? If so, where can I find them?
+- **Are the photos also stored on the self-o-mat? If so, where can I find them?**
 
-  This depends on your settings. Storage is enabled/disabled using the setting variable `storage_enabled` inside of `${HOME}/.selfomat_settings.json`. The storage location is configured by setting the `image_dir` variable inside of `./settings/<box_type>.json` accordingly.
+  This depends on your settings. The storage location is configured by setting the `image_dir` variable inside of `./settings/<box_type>.json` accordingly. To enabled/disabled disabling storage use the [web-app](#web-app). The software changes and uses the setting variable `storage_enabled` inside of `${HOME}/.selfomat_settings.json` in the background. 
+
+- Can I enable/disable printing?
+
+  Yes, the [web-app](#web-app) interface provides a switch to enable/disable printing during runtime. The software changes and uses the setting variable `printer_enable` inside of `${HOME}/.selfomat_settings.json` in the background. 
