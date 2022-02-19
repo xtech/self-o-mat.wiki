@@ -30,9 +30,9 @@ Cross reference: [Hardware#computers](https://github.com/xtech/self-o-mat/wiki/H
   * `<box_type>.json`:
     * setup-specific settings are stored in this JSON file; at startup the code tries to open the JSON file with where `box_type` is initialized to a hard-coded default value during compile-time but can be replaced by the contents of `/opt/.selfomat.type` (see above)
     * settings inside the file are: `camera_type`, `has_flash`, `has_button`, `disable_watchdog`, `debug`, `button_port_name`, `image_dir` , `show_led_setup`, `force_image_dir_mountpoint`, `fullscreen`.
-      * You need to give a valid `image_dir` and specify whether it needs to be a mount point or not via `force_image_dir_mountpoint` (`<HOME>/<USERNAME>/Pictures` is a possibility).
+      * You need to give a valid `image_dir` and specify whether it needs to be a mount point or not via `force_image_dir_mountpoint` (`${HOME}/<USERNAME>/Pictures` is a possibility).
   * **please note** that the `./settings` files are copied to `./build/settings` at build time and changes after a build/ before a new build **do not apply inside of `./settings`**
-* inside `<HOME>/`
+* inside `${HOME}/`
   * `.selfomat_settings.json`: 
     * settings: `trigger_counter`, `storage_enabled`, `printer_enabled`, `template_enabled`, `flash_enabled`, `show_agreement`, `filter_choice`, `filter_gain`, `debug_log_enabled`, `autofocus_before_trigger`, `frontend_language_choice`)
     * acessed by `BoothLogic::readSettings()` and `BoothLogic::readSettings()`
@@ -89,8 +89,12 @@ Settings changes made via the web server applied to the standalone photo booth a
 
 CUPS (formerly an acronym for Common UNIX Printing System) is a modular printing system for Unix-like computer operating systems which allows a computer to act as a print server. It also provides a web interface. It can be accessed using the URL `http://<IP>:631` or `http://localhost:631` on the local machine.
 
-# Tips and tricks
+# Tips and tricks, Q&A
 
 - I am running my own setup. Is there a way to automatically unmount the DSLR's SD card? _(see also discussion [#25](https://github.com/xtech/self-o-mat/discussions/25))_
 
   Typically there is no need to have an SD card inserted into your DSLR. However, using the command `gio mount -s gphoto2` should do the trick.
+
+- Are the photos also stored on the self-o-mat? If so, where can I find them?
+
+  This depends on your settings. Storage is enabled/disabled using the setting variable `storage_enabled` inside of `${HOME}/.selfomat_settings.json`. The storage location is configured by setting the `image_dir` variable inside of `./settings/<box_type>.json` accordingly.
