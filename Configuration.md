@@ -88,3 +88,9 @@ Settings changes made via the web server applied to the standalone photo booth a
 # CUPS
 
 CUPS (formerly an acronym for Common UNIX Printing System) is a modular printing system for Unix-like computer operating systems which allows a computer to act as a print server. It also provides a web interface. It can be accessed using the URL `http://<IP>:631` or `http://localhost:631` on the local machine.
+
+# Tips and tricks
+
+- I am running my own setup. Is there a way to automatically unmount the DSLR's SD card? _(see also discussion [#25](https://github.com/xtech/self-o-mat/discussions/25))_
+
+  Typically there is no need to have an SD card inserted into your DSLR. However, using the command `gio mount -s gphoto2` should do the trick.
