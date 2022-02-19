@@ -81,6 +81,8 @@ Expected properties: `offset_x`, `offset_y`, `offset_w`, `offset_h`
 
 The self-o-mat software provides a configuration website via built-in web server. The web server uses port 9080, i.e. it can be accessed using the URL `http://<IP>:9080` or `http://localhost:9080` on the local machine.
 
+![webapp](https://user-images.githubusercontent.com/6305922/154808089-a175e10b-8a2d-4cd9-8bbc-11762daa45ab.png)
+
 The interface between the web server and the standalone photo booth application is [Protocol Buffers (Protobuf)](https://en.wikipedia.org/wiki/Protocol_Buffers) - a free and open-source cross-platform data format used to serialize structured data. The message definitions can be found in [ap.proto](https://github.com/xtech/self-o-mat/blob/master/api.proto).
 
 Settings changes made via the web server applied to the standalone photo booth application are applied instantly since the web server directly calls C++ functions. All settings are stored on photo booth power off.
@@ -88,6 +90,11 @@ Settings changes made via the web server applied to the standalone photo booth a
 # CUPS
 
 CUPS (formerly an acronym for Common UNIX Printing System) is a modular printing system for Unix-like computer operating systems which allows a computer to act as a print server. It also provides a web interface. It can be accessed using the URL `http://<IP>:631` or `http://localhost:631` on the local machine.
+
+![cups](https://user-images.githubusercontent.com/6305922/154808088-99bf7f3f-bfa9-44e5-b7e7-f2774a6ae4ec.png)
+
+_Note: Using the link "CUPS Printer Setup" from inside the [web-app](#web-app) won't work for all setups as it currently assumes the fix static IP 192.168.4.1._
+
 
 # Tips and tricks, Q&A
 
@@ -99,6 +106,6 @@ CUPS (formerly an acronym for Common UNIX Printing System) is a modular printing
 
   This depends on your settings. The storage location is configured by setting the `image_dir` variable inside of `./settings/<box_type>.json` accordingly. To enabled/disabled disabling storage use the [web-app](#web-app). The software changes and uses the setting variable `storage_enabled` inside of `${HOME}/.selfomat_settings.json` in the background. 
 
-- Can I enable/disable printing?
+- **Can I enable/disable printing?**
 
   Yes, the [web-app](#web-app) interface provides a switch to enable/disable printing during runtime. The software changes and uses the setting variable `printer_enable` inside of `${HOME}/.selfomat_settings.json` in the background. 
