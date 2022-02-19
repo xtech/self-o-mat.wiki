@@ -1,10 +1,10 @@
 The [self-o-mat kits provided by x-tech UG](https://shop.self-o-mat.de/18-fotobox-bausatz) include a controller board.
 
 The Arduino-based board 
-* connects the arcade button and the LED ring (with 16 LEDs as default) to a Raspberry Pi single board computer and
+* connects the arcade button and the LED ring (with 16 LEDs as default; other number of LEDs can be used and configured in the [web-app](../Configuration#web-app)) to a Raspberry Pi single board computer and
 * powers the screen and the Raspberry Pi and connects the on/off switch.
 
-The communication interface betwenn the Arduino and the Raspberry Pi is a serial interface.
+The communication interface between the Arduino and the Raspberry Pi is a serial interface.
 
 
 # Hardware
