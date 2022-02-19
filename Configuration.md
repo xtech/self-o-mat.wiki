@@ -83,7 +83,7 @@ The self-o-mat software provides a configuration website via built-in web server
 
 ![webapp](https://user-images.githubusercontent.com/6305922/154808089-a175e10b-8a2d-4cd9-8bbc-11762daa45ab.png)
 
-The interface between the web server and the standalone photo booth application is [Protocol Buffers (Protobuf)](https://en.wikipedia.org/wiki/Protocol_Buffers) - a free and open-source cross-platform data format used to serialize structured data. The message definitions can be found in [ap.proto](https://github.com/xtech/self-o-mat/blob/master/api.proto).
+The interface between the web server and the standalone photo booth application is [Protocol Buffers (Protobuf)](https://en.wikipedia.org/wiki/Protocol_Buffers) - a free and open-source cross-platform data format used to serialize structured data. The message definitions can be found in the file [api.proto](https://github.com/xtech/self-o-mat/blob/master/api.proto).
 
 Settings changes made via the web server applied to the standalone photo booth application are applied instantly since the web server directly calls C++ functions. All settings are stored on photo booth power off.
 
