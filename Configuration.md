@@ -87,6 +87,11 @@ The interface between the web server and the standalone photo booth application 
 
 Settings changes made via the web server applied to the standalone photo booth application are applied instantly since the web server directly calls C++ functions. All settings are stored on photo booth power off.
 
+There's a short description how to configure NGINX to forward HTTP requests from the network: https://github.com/xtech/self-o-mat/discussions/14#discussioncomment-2260732
+
+Re-building: The web app is currently described in the context of the following discussion: https://github.com/xtech/self-o-mat/discussions/28
+
+
 # CUPS
 
 CUPS (formerly an acronym for Common UNIX Printing System) is a modular printing system for Unix-like computer operating systems which allows a computer to act as a print server. It also provides a web interface. It can be accessed using the URL `http://<IP>:631` or `http://localhost:631` on the local machine.
