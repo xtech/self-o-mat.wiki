@@ -35,7 +35,7 @@ Cross reference: [Hardware#computers](https://github.com/xtech/self-o-mat/wiki/H
 * inside `${HOME}/`
   * `.selfomat_settings.json`: 
     * settings: `trigger_counter`, `storage_enabled`, `printer_enabled`, `template_enabled`, `flash_enabled`, `show_agreement`, `filter_choice`, `filter_gain`, `debug_log_enabled`, `autofocus_before_trigger`, `frontend_language_choice`)
-    * acessed by `BoothLogic::readSettings()` and `BoothLogic::readSettings()`
+    * acessed by methods `BoothLogic::readSettings()` and `BoothLogic::writeSettings()`
     * `BoothLogic::readSettings()` tries to read settings from this file and otherwise (if the file does not exist) uses hard-coded default values
     * `BoothLogic::readSettings()` tries to write this file
 * internationalization ("i18n") is controlled by the files in `./i18n`
