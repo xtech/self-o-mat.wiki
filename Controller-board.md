@@ -4,12 +4,12 @@ The Arduino-based board
 * connects the arcade button and the LED ring (with 16 LEDs as default; other number of LEDs can be used and configured in the [web-app](../Configuration#web-app)) to a Raspberry Pi single board computer and
 * powers the screen and the Raspberry Pi and connects the on/off switch.
 
-The communication interface between the Arduino and the Raspberry Pi is a serial interface.
+The communication interface between the Arduino and the Raspberry Pi is a [serial interface](#serial-interface), see details below.
 
 
 # Hardware
 
-The original board is based on an Arduino Nano.
+The original board is based on an ATmega328 MCU based [Arduino Nano](https://docs.arduino.cc/hardware/nano).
 
 # Wiring
 
