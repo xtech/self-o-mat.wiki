@@ -66,7 +66,9 @@ List of commands, command arguments and expected responses:
 
 ### Settings structure
 
-The "write settings" command consists of a '$' byte and is followed by `sizeof(settings)` bytes of data. The settings data type is a struct which holds all settings of the self-o-mat controller board. The last two bytes of the struct are used as CRC checksum. Finally a space character ' ' needs to be sent in order to finalize the packet.
+Settings relevant for using the controller board (i.e. hardware related settings, see list below) are stored in and read from the Arduino's EEPROM using [Arduino's EEPROM Library](https://docs.arduino.cc/learn/built-in-libraries/eeprom).
+
+The "write settings" command consists of a '$' byte and is followed by `sizeof(settings)` bytes of data. The settings data type is a struct which holds all settings of the self-o-mat controller board. The last two bytes of the struct are used as CRC16 checksum ("false CCITT") - and calculated using [Frank Bösing's FastCRC library](https://github.com/FrankBoesing/FastCRC). Finally a space character ' ' needs to be sent in order to finalize the packet.
 
 ```
 #pragma pack(push, 1)
@@ -82,6 +84,24 @@ The "write settings" command consists of a '$' byte and is followed by `sizeof(s
             } __attribute__((packed)) settings;
 #pragma pack(pop)
 ```
+
+Two instances of type `settings` are declared and initialized inside of [Arduino/SelfomatController/globals.cpp](https://github.com/xtech/self-o-mat/blob/master/Arduino/SelfomatController/globals.cpp):
+
+```
+struct settings settings = {0};
+
+struct settings default_settings = {
+  .ledTypeIndex = 0, // RGB
+  .ledCount = 16, // Default for our box
+  .ledOffset = 0, // We can't know this
+  .countDownMillis = 3000, // Seems reasonable
+  .flashDurationMicros = 10000,
+  .flashMode = 0,
+  .maxLedBrightness = 255,
+  .crcChecksum = 0
+};
+```
+
 
 
 # Firmware
