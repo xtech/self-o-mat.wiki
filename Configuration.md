@@ -44,6 +44,24 @@ Cross reference: [Hardware#computers](https://github.com/xtech/self-o-mat/wiki/H
   * `[de|en.json]`: language definition files (German/English) for the browser accessible settings app
 
 
+Example `.selfomat_settings.json`:
+
+```
+{
+    "show_agreement": "false",
+    "trigger_counter": "914",
+    "storage_enabled": "true",
+    "printer_enabled": "true",
+    "template_enabled": "true",
+    "flash_enabled": "false",
+    "filter_gain": "0.89999997615814209",
+    "filter_choice": "1",
+    "debug_log_enabled": "false",
+    "autofocus_before_trigger": "false",
+    "frontend_language_choice": "1"
+}
+```
+
 ## Templates
 
 Templates basically provide an overlay over the photo printouts.
