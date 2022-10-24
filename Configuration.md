@@ -37,7 +37,7 @@ Cross reference: [Hardware#computers](https://github.com/xtech/self-o-mat/wiki/H
     * settings: `trigger_counter`, `storage_enabled`, `printer_enabled`, `template_enabled`, `flash_enabled`, `show_agreement`, `filter_choice`, `filter_gain`, `debug_log_enabled`, `autofocus_before_trigger`, `frontend_language_choice`)
     * acessed by methods `BoothLogic::readSettings()` and `BoothLogic::writeSettings()`
     * `BoothLogic::readSettings()` tries to read settings from this file and otherwise (if the file does not exist) uses hard-coded default values
-    * `BoothLogic::readSettings()` tries to write this file
+    * `BoothLogic::writeSettings()` tries to write this file
 * internationalization ("i18n") is controlled by the files in `./i18n`
   * related: `frontend_language_choice` as set in `.selfomat_settings.json` (see above) set the frontend language
   * `[de|en|fr]_frontend.json`: language definition files (German/English/French) for the photo booth's screen UI
