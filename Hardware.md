@@ -12,21 +12,26 @@
 * @maehw also uses an 10.1" screen with a resolution of 1280 × 800 (by Waveshare); it connects via HDMI and also provides capacitive touch; the touch screen functionality is provided as USB HMI device but should be deactivated (for now)
 
 
+## Controller board
+
+* Either use the controller board contained in the [self-o-mat kits provided by x-tech UG](https://shop.self-o-mat.de/18-fotobox-bausatz)or a DIY solution
+  * Connects the arcade button and the LED ring to a Raspberry Pi
+  * Powers the screen and the Raspberry Pi and connects the on/off switch
+  * has its own wiki page: [Controller board](https://github.com/xtech/self-o-mat/wiki/Controller-board)
+
+
 ## Optional accessories
 
 * Arcade button (trigger)
 * On/off switch
 * LED ring (to show countdown)
 * Power supplies
-* [self-o-mat kits provided by x-tech UG](https://shop.self-o-mat.de/18-fotobox-bausatz): Controller-Board -> has its own wiki page: [Controller board](https://github.com/xtech/self-o-mat/wiki/Controller-board)
-  * Connects the arcade button and the LED ring to a Raspberry Pi
-  * Powers the screen and the Raspberry Pi and connects the on/off switch
 * Cables
 
 
 # Cameras
 
-tbc
+A list of cameras that have successfully been tested with self-o-mat usage has been started in the git repository's [README.md](https://github.com/xtech/self-o-mat/blob/master/README.md) file. The list of supported cameras can be continued here.
 
 
 # Printers
