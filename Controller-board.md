@@ -39,7 +39,7 @@ The serial interface uses a baudrate of 38400.
 
 ## Serial protocol
 
-The communication between the Arduino and the Raspberry Pi is encoded with [Consistent Overhead Byte Stuffing (COBS)](https://en.wikipedia.org/wiki/Consistent_Overhead_Byte_Stuffing). The null/zero byte (`0x00`) cannot be used as delimiter because of issues with the boot loader. This is why the space character (`0x20`) has been chosen. For packet decoding and encoding the [PacketSerial Arduino library](https://www.arduino.cc/reference/en/libraries/packetserial/) is used.
+The communication between the Arduino and the Raspberry Pi is encoded with [Consistent Overhead Byte Stuffing (COBS)](https://en.wikipedia.org/wiki/Consistent_Overhead_Byte_Stuffing). The null/zero byte (`0x00`) cannot be used as delimiter because of issues with the boot loader. This is why the space character (`0x20`) has been chosen. For packet decoding and encoding the [PacketSerial Arduino library](https://www.arduino.cc/reference/en/libraries/packetserial/) is used. The implementation uses Arduino's default [`Serial`](https://www.arduino.cc/reference/en/language/functions/communication/serial/) [stream](https://www.arduino.cc/reference/en/language/functions/communication/stream/). All Arduino boards have at least one serial port. On Uno, Nano, Mini, and Mega, pins 0 and 1 are used for communication with the computer (in this case the Raspberry Pi SBC).
 
 ## Serial commands
 
