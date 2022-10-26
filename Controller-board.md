@@ -151,7 +151,7 @@ exit status 1
 PinChangeInterrupt.h: No such file or directory
 ```
 
-You forgot to add the PinChangeInterrupt library by NicoHood. Select *Tools > Manage Libraries...* from the menu. Search for "PinChangeInterrupt", select the correct library and click the *Install* button.
+You forgot to add the PinChangeInterrupt library by NicoHood. Select *Tools > Manage Libraries...* from the menu. Search for "PinChangeInterrupt", select the correct library and click the *Install* button. (See also: https://github.com/NicoHood/PinChangeInterrupt)
 
 <a href="https://user-images.githubusercontent.com/6305922/142622969-5f1d2ddc-01fa-4bed-91ba-2305b275ebd3.png" width="600px">
 
