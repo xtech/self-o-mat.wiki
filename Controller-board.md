@@ -17,12 +17,14 @@ Here it the pinout used by the firmware:
 
 | Pin | Alias        | Function          | Input/Output | Connection                                                             |
 |-----|--------------|-------------------|--------|------------------------------------------------------------------------------|
-| 4   | `PIN_LED`    | NeoPixel data pin | Output | To NeoPixel data input                                                       |
 | 2   | `PIN_BUTTON` | Trigger Button    | Input  | Connect trigger button with a pull-up resistor                               |
 | 3   | `PIN_SWITCH` | ON/OFF Switch     | Input  | Connect ON/OFF switch with a pull-up or pull-down resistor. Pin is active low: connection to GND will switch on, connection to 5V will switch off. If not needed, connect to GND for always enabled. |
+| 4   | `PIN_LED`    | NeoPixel data pin | Output | To NeoPixel data input                                                       |
+| 7   | `PIN_FLASH_CAM_TRIGGER` | Camera flash trigger | Input  | Flash trigger from camera (probably only for older revisions)  |
 | 8   | `PIN_ON`     | POWER             | Output | Can be used to control PC/screen power. Connect PC/screen via relay or leave open if unused |
-| ?   | `PIN_FLASH_CAM_TRIGGER` | Camera flash trigger | Input  | Flash trigger from camera (probably only for older revisions)  |
-| ?   | `PIN_FLASH_ON` | Flash enable signal | Output | GPIO pin to switch on Flash on custom PCB (probably only for older revisions) |
+| 11  | `PIN_FLASH_ON` | Flash enable signal | Output | GPIO pin to switch on Flash on custom PCB (probably only for older revisions), initialized to `LOW` |
+| 19  | `PIN_LEVEL_SHIFTER_OE` |                   | Output |   |
+| 20  | `PIN_STATUS` |                   | Output |   |
 
 The pin definitions can be found in [*globals.h*](https://github.com/xtech/self-o-mat/blob/master/Arduino/SelfomatController/globals.h).
 
