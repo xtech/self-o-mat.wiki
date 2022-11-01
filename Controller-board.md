@@ -2,7 +2,7 @@ The [self-o-mat kits provided by x-tech UG](https://shop.self-o-mat.de/18-fotobo
 
 The Arduino-based board 
 * connects the arcade button and the LED ring (with 16 LEDs as default; other number of LEDs can be used and configured in the [web-app](../Configuration#web-app)) to a Raspberry Pi single board computer and
-* powers the screen and the Raspberry Pi and connects the on/off switch.
+* _can_ be used to power the screen and the Raspberry Pi and connects the on/off switch.
 
 The communication interface between the Arduino and the Raspberry Pi is a [serial interface](#serial-interface), see details below.
 
@@ -27,7 +27,9 @@ Here it the pinout used by the firmware:
 | 19  | `PIN_LEVEL_SHIFTER_OE` |                   | Output |   |
 | 20  | `PIN_STATUS` |                   | Output |   |
 
-The pin definitions can be found in [*globals.h*](https://github.com/xtech/self-o-mat/blob/master/Arduino/SelfomatController/globals.h).
+In custom setups it is required to connect at least `PIN_BUTTON` and `PIN_SWITCH` and also recommended (due to user experience) to also connect `PIN_LED`. All other pins are optional in such a setup.
+
+The pin definitions can be found in [*globals.h*](https://github.com/xtech/self-o-mat/blob/master/Arduino/SelfomatController/globals.h). 
 
 **Please take care when changing these as there may be dependencies on PCBs/hard-wiring!**
 
