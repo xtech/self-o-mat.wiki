@@ -4,7 +4,7 @@ There are at least three ways:
 
 * Using a Raspberry Pi single board computer
   * Use the [self-o-mat Base System](https://help.self-o-mat.de/books/english-manuals/page/downloads)
-  * Start with a fresh Raspberry Pi OS installation
+  * Start with a fresh [Raspberry Pi OS installation](https://www.raspberrypi.com/software/operating-systems/)
 * Using your Linux machine (laptop, desktop, etc.)
 
 Cross reference: [Hardware#computers](https://github.com/xtech/self-o-mat/wiki/Hardware#computers).
@@ -12,7 +12,7 @@ Cross reference: [Hardware#computers](https://github.com/xtech/self-o-mat/wiki/H
 
 ## Fresh Raspberry Pi OS installation
 
-* Flash the OS image on an SD card and put it back into the Raspberry Pi (flashing can be done by using `dd` or another tool)
+* Flash the OS image on an SD card and put it back into the Raspberry Pi (flashing can be done by using `dd` or another tool, e.g. `rpi-imager`)
 * It's recommended to attach a keyboard, a mouse and a screen for the initial configuration
 * Boot the Raspberry Pi and follow the configuration guide (localization, resetting the password, WiFi, etc.) (if accidentally closed it can be re-run by calling `sudo piwiz`)
 * Install software updates
