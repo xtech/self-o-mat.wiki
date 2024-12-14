@@ -98,7 +98,7 @@ Expected properties: `offset_x`, `offset_y`, `offset_w`, `offset_h`
 
 # Web app
 
-The self-o-mat software provides a configuration website via built-in web server. The web server uses port 9080, i.e. it can be accessed using the URL `http://<IP>:9080` or `http://localhost:9080` on the local machine.
+The self-o-mat software provides a configuration website via built-in web server. The web server uses port 9080, i.e. it can be accessed using the URL `http://<IP>:9080/app` or `http://localhost:9080/app` on the local machine.
 
 ![webapp](https://user-images.githubusercontent.com/6305922/154808089-a175e10b-8a2d-4cd9-8bbc-11762daa45ab.png)
 
