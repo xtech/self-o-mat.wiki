@@ -12,7 +12,8 @@ Cross reference: [Hardware#computers](https://github.com/xtech/self-o-mat/wiki/H
 
 ## Fresh Raspberry Pi OS installation
 
-* Flash the OS image on an SD card and put it back into the Raspberry Pi (flashing can be done by using `dd` or another tool, e.g. `rpi-imager`)
+* Flash the OS image on an SD card and put it back into the Raspberry Pi (flashing can be done by using `dd` or another tool, e.g. Raspberry Pi Imager (`rpi-imager`))
+  * Raspberry Pi Imager has an advanced menu which is hidden away from general users just looking to write an operating system for the Pi. To activate the menu, press Ctrl + Shift + X to gain access to advanced options that enable advanced users to customize the OS to meet their needs before writing the image to the micro SD card. 
 * It's recommended to attach a keyboard, a mouse and a screen for the initial configuration
 * Boot the Raspberry Pi and follow the configuration guide (localization, resetting the password, WiFi, etc.) (if accidentally closed it can be re-run by calling `sudo piwiz`)
 * Install software updates
