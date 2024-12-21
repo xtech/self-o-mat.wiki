@@ -133,3 +133,7 @@ _Note: Using the link "CUPS Printer Setup" from inside the [web-app](#web-app) w
 - **Can I enable/disable printing?**
 
   Yes, the [web-app](#web-app) interface provides a switch to enable/disable printing during runtime. The software changes and uses the setting variable `printer_enable` inside of `${HOME}/.selfomat_settings.json` in the background. 
+
+- **Can I start self-o-mat from a remote machine?**
+
+  Yes, when ssh is enabled, then connect to the machine self-o-mat is running on and type `export DISPLAY=:0.0 && ./self_o_mat.app` from the build directory (i.e. `~/self-o-mat/build`).
