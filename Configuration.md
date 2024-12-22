@@ -137,3 +137,7 @@ _Note: Using the link "CUPS Printer Setup" from inside the [web-app](#web-app) w
 - **Can I start self-o-mat from a remote machine?**
 
   Yes, when ssh is enabled, then connect to the machine self-o-mat is running on and type `export DISPLAY=:0.0 && ./self_o_mat.app` from the build directory (i.e. `~/self-o-mat/build`).
+
+- **Instead of using git on the RPi, is there another way to copy the repository files? (e.g. if there's no internet connection on the RPi, only local WiFi)**
+
+  Yes, e.g. clone a single branch on your local developer machine in the same network: `git clone --recursive -b fix/web-UI --single-branch https://github.com/xtech/self-o-mat.git self-o-mat2` (here branch "" is cloned to destination folder "self-o-mat2"; you probably want to choose branch "master"); then use `rsync` to remote-copy all the files to the RPi using its IP address, e.g. `rsync -avz -e ssh --progress self-o-mat2/ pi@192.168.23.42:/home/pi/self-o-mat`.
